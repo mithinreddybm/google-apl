@@ -1,0 +1,141 @@
+// matches.js — Mock match data with events
+export const matches = [
+  {
+    id: 'm1',
+    homeTeam: 'csk',
+    awayTeam: 'mi',
+    homeScore: '185/4',
+    awayScore: '170/6',
+    status: 'LIVE',
+    minute: '18.2',
+    competition: 'Indian Premier League',
+    matchday: 'Matchday 32',
+    date: '2026-04-18',
+    venue: 'M. A. Chidambaram Stadium',
+    attendance: '38,000',
+    events: [
+      { id: 'e1', type: 'six', team: 'csk', player: 'Ruturaj Gaikwad', minute: '2.4', detail: 'Massive six over long-on!' },
+      { id: 'e2', type: 'wicket', team: 'csk', player: 'Devon Conway', minute: '5.1', detail: 'Caught behind by Ishan Kishan' },
+      { id: 'e3', type: 'four', team: 'mi', player: 'Rohit Sharma', minute: '5.5', detail: 'Beautiful cover drive' },
+      { id: 'e4', type: 'wicket', team: 'mi', player: 'Suryakumar Yadav', minute: '12.3', detail: 'Bowled by Ravindra Jadeja' },
+      { id: 'e5', type: 'six', team: 'csk', player: 'MS Dhoni', minute: '19.4', detail: 'Helicopter shot into the stands!' },
+      { id: 'e6', type: 'review', team: 'mi', detail: 'LBW review — Wickets missing', minute: '15.2' },
+    ],
+    reactions: {},
+  },
+  {
+    id: 'm2',
+    homeTeam: 'rcb',
+    awayTeam: 'kkr',
+    homeScore: '215/3',
+    awayScore: '89/2',
+    status: 'LIVE',
+    minute: '8.4',
+    competition: 'Indian Premier League',
+    matchday: 'Matchday 32',
+    date: '2026-04-18',
+    venue: 'M. Chinnaswamy Stadium',
+    attendance: '35,000',
+    events: [
+      { id: 'e7', type: 'six', team: 'rcb', player: 'Virat Kohli', minute: '3.2', detail: 'Flicked over square leg for a maximum' },
+      { id: 'e8', type: 'review', team: null, detail: 'Catch check — Not out', minute: '6.1' },
+      { id: 'e9', type: 'four', team: 'rcb', player: 'Glenn Maxwell', minute: '11.5', detail: 'Reverse sweep for four' },
+      { id: 'e10', type: 'wicket', team: 'kkr', player: 'Shreyas Iyer', minute: '4.3', detail: 'Caught at slip' },
+    ],
+    reactions: {},
+  },
+  {
+    id: 'm3',
+    homeTeam: 'rr',
+    awayTeam: 'dc',
+    homeScore: '45/0',
+    awayScore: '-',
+    status: 'LIVE',
+    minute: '5.0',
+    competition: 'Indian Premier League',
+    matchday: 'Matchday 30',
+    date: '2026-04-18',
+    venue: 'Sawai Mansingh Stadium',
+    attendance: '28,000',
+    events: [
+      { id: 'e11', type: 'four', team: 'rr', player: 'Yashasvi Jaiswal', minute: '1.2', detail: 'Pulled through mid-wicket' },
+      { id: 'e12', type: 'six', team: 'rr', player: 'Jos Buttler', minute: '3.4', detail: 'Straight over the bowler\'s head' },
+    ],
+    reactions: {},
+  },
+  {
+    id: 'm4',
+    homeTeam: 'srh',
+    awayTeam: 'lsg',
+    homeScore: '198/6',
+    awayScore: '201/4',
+    status: 'FT',
+    minute: '19.5',
+    competition: 'Indian Premier League',
+    matchday: 'Matchday 31',
+    date: '2026-04-15',
+    venue: 'Rajiv Gandhi International Cricket Stadium',
+    attendance: '39,000',
+    events: [
+      { id: 'e13', type: 'six', team: 'srh', player: 'Heinrich Klaasen', minute: '14.2', detail: 'Huge hit over cow corner' },
+      { id: 'e14', type: 'wicket', team: 'lsg', player: 'KL Rahul', minute: '2.5', detail: 'LBW' },
+      { id: 'e15', type: 'four', team: 'lsg', player: 'Nicholas Pooran', minute: '16.4', detail: 'Driven powerfully down the ground' },
+      { id: 'e16', type: 'six', team: 'lsg', player: 'Marcus Stoinis', minute: '19.5', detail: 'Winning shot! Hooked for six.' },
+    ],
+    reactions: {},
+  },
+  {
+    id: 'm5',
+    homeTeam: 'pbks',
+    awayTeam: 'gt',
+    homeScore: '165/8',
+    awayScore: '168/2',
+    status: 'FT',
+    minute: '18.1',
+    competition: 'Indian Premier League',
+    matchday: 'Matchday 30',
+    date: '2026-04-12',
+    venue: 'PCA Stadium, Mohali',
+    attendance: '26,000',
+    events: [
+      { id: 'e20', type: 'wicket', team: 'pbks', player: 'Shikhar Dhawan', minute: '3.1', detail: 'Caught at point' },
+      { id: 'e21', type: 'six', team: 'gt', player: 'Shubman Gill', minute: '8.4', detail: 'Lofted over cover' },
+      { id: 'e22', type: 'fifty', team: 'gt', player: 'Sai Sudharsan', minute: '14.2', detail: 'Reached his half-century in 35 balls' },
+      { id: 'e23', type: 'four', team: 'gt', player: 'David Miller', minute: '18.1', detail: 'Finishes the game with a boundary' },
+    ],
+    reactions: {},
+  },
+  {
+    id: 'm6',
+    homeTeam: 'kkr',
+    awayTeam: 'csk',
+    homeScore: '140/9',
+    awayScore: '141/3',
+    status: 'FT',
+    minute: '17.3',
+    competition: 'Indian Premier League',
+    matchday: 'Matchday 30',
+    date: '2026-04-11',
+    venue: 'Eden Gardens',
+    attendance: '66,000',
+    events: [
+      { id: 'e24', type: 'four', team: 'kkr', player: 'Andre Russell', minute: '15.5', detail: 'Smashed down the ground' },
+      { id: 'e25', type: 'wicket', team: 'kkr', player: 'Rinku Singh', minute: '18.2', detail: 'Caught at deep mid-wicket' },
+      { id: 'e26', type: 'six', team: 'csk', player: 'Shivam Dube', minute: '12.4', detail: 'Massive six over long-on' },
+      { id: 'e27', type: 'four', team: 'csk', player: 'Ravindra Jadeja', minute: '17.3', detail: 'Swept away for the winning runs' },
+    ],
+    reactions: {},
+  },
+];
+
+export function getMatch(id) {
+  return matches.find(m => m.id === id);
+}
+
+export function getLiveMatches() {
+  return matches.filter(m => m.status === 'LIVE');
+}
+
+export function getRecentMatches() {
+  return matches.filter(m => m.status === 'FT');
+}
